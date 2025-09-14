@@ -1,0 +1,159 @@
+/* Default styles (Vite/CRA ke) */
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/* --------------------------------------------------- */
+/* ✅ LOGIN PAGE PREMIUM DESIGN */
+/* --------------------------------------------------- */
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(135deg, #1d2671, #c33764);
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.login-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.3);
+  max-width: 380px;
+  width: 100%;
+  text-align: center;
+  color: white;
+}
+
+.login-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.login-subtitle {
+  font-size: 14px;
+  color: #ddd;
+  margin-bottom: 25px;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* ✨ Stylish Input Fields */
+.login-input {
+  padding: 14px 18px;
+  border: 2px solid transparent;
+  border-radius: 12px;
+  outline: none;
+  font-size: 15px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.login-input::placeholder {
+  color: #aaa;
+  font-weight: 400;
+  letter-spacing: 0.3px;
+}
+
+.login-input:focus {
+  border-color: #667eea;
+  background: rgba(255, 255, 255, 0.15);
+  box-shadow: 0 0 8px rgba(102, 126, 234, 0.6);
+  transform: scale(1.02);
+}
+
+.login-input:hover {
+  background: rgba(255, 255, 255, 0.18);
+  border-color: #764ba2;
+}
+
+.login-input:focus::placeholder {
+  opacity: 0.5;
+  transform: translateX(4px);
+  transition: 0.3s ease;
+}
+
+/* Button */
+.login-btn {
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  background: linear-gradient(90deg, #667eea, #764ba2);
+  color: white;
+  transition: transform 0.2s, background 0.3s;
+}
+
+.login-btn:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(90deg, #5a67d8, #6b46c1);
+}
+
+.login-btn:active {
+  transform: translateY(1px);
+}
+
+.login-message {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #ffdfdf;
+}
